@@ -125,10 +125,10 @@ function App() {
   return (
     <main>
       <header>
-        <img src="./assets/logo.png" alt="hero" />
+        <img src="./public/logo.png" alt="hero" />
       </header>
       <section className="hero">
-        <img src="./assets/banner.png" alt="banner" />
+        <img src="./public/banner.png" alt="banner" />
       </section>
       <FormularioDeEvento temas={temas} aoSubmit={adicionarEvento} />
       <section className="contaner">
