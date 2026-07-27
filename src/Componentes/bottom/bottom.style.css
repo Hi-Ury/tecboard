@@ -1,0 +1,15 @@
+.bottom {
+    font-weight: 600;
+    font-size: var(--font-size-md);
+    color: var(--color-bg-general);
+    background-color: var(--color-primary-green);
+    padding: 8px 16px;
+    border-radius: var(--radius-default);
+    border: none;
+    text-align: center;
+
+    &:hover {
+      cursor: pointer;
+      opacity: 0.8;
+    }
+}

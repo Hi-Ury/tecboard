@@ -1,0 +1,90 @@
+:root {
+  /* --- FONT FAMILIES --- */
+  --font-body: 'Work Sans', sans-serif;
+  --font-titles: 'Orbitron', sans-serif;
+
+  /* --- COLORS --- */
+  /* Neutras */
+  --color-bg-general: #06151A;
+  --color-bg-components: #212121;
+  --color-text-secondary: #33353F;
+  --color-text-primary: #FFFFFF;
+  
+  /* Primárias & Gradientes */
+  --color-primary-green: #17D9B1;
+  --gradient-banner: linear-gradient(180deg, #17D981 0%, #06151A 100%);
+
+  /* --- TYPOGRAPHY (Font Sizes & Line Heights) --- */
+  /* Body Text */
+  --font-size-xl: 1.562rem;    /* 25px */
+  --font-size-l: 1.25rem;      /* 20px */
+  --font-size-md: 1.00rem;     /* 16px */
+  --font-size-s: 0.812rem;     /* 13px */
+  --font-size-xs: 0.625rem;    /* 10px */
+  
+  --line-height-body: 120%;
+
+  /* Headings */
+  --font-size-h1: 4.75rem;     /* 76px */
+  --font-size-h2: 3.812rem;    /* 61px */
+  --font-size-h3: 3.062rem;    /* 49px */
+  --font-size-h4: 2.438rem;    /* 39px */
+  --font-size-h5: 1.938rem;    /* 31px */
+  --font-size-h6: 1.562rem;    /* 25px */
+  
+  --line-height-headings: 125%;
+
+  /* --- BORDERS (Border Radius) --- */
+  --radius-tags: 4px;
+  --radius-default: 8px;       /* Demais elementos */
+
+  /* --- SPACING --- */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+  --spacing-xl: 80px;
+}
+
+/* =========================
+   RESET
+========================= */
+/* 1. Remove margens e preenchimentos padrão e define o box-sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+}
+
+/* 2. Garante que o body ocupe a altura total e tenha uma renderização de fonte limpa */
+body {
+  background-color: var(--color-bg-general);
+  min-height: 100vh;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 3. Facilita o trabalho com imagens e elementos de mídia */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 4. Remove estilos padrão de listas (útil para menus e navbars) */
+ul, ol {
+  list-style: none;
+}
+
+/* 5. Herda fontes para elementos de formulário (que por padrão ignoram a fonte do body) */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 6. Remove sublinhados padrão de links */
+a {
+  text-decoration: none;
+  color: inherit; /* Faz o link herdar a cor do texto pai */
+}

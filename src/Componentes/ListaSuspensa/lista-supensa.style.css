@@ -1,0 +1,10 @@
+.campo-lista-suspensa-form {
+  width: 100%;
+  padding: 8px 16px;
+  border: 1px solid var(--color-text-secondary);
+  border-radius: var(--radius-default);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-body);
+  background-color: transparent;
+  color: var(--color-text-primary);
+}

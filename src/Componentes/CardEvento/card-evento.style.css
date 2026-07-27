@@ -1,0 +1,49 @@
+.card-evento {
+    background-color: var(--color-bg-components);
+    display: flex;
+    flex-direction: column;
+    width: 282px;
+    color: var(--color-text-primary);
+
+    p,h4 {
+        margin: 0;
+    }
+
+    h4 {
+        font-family: var(--font-titles);
+        font-weight: 700;
+        font-size: var(--font-size-xl);
+        line-height: 125%;
+    }
+
+}
+
+.card-evento-body {
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.tag {
+    background-color: var(--color-text-secondary);
+    color: var(--color-text-primary);
+    padding: 8px;
+    border-radius: var(--radius-tags);
+    font-family: var(--font-titles);
+    font-weight: 700;
+    font-size: var(--font-size-xs);
+    line-height: 120%;
+    letter-spacing: 10%;
+    text-transform: uppercase;
+}
+
+.card-evento-data {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: var(--font-size-s);
+    line-height: 120%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}

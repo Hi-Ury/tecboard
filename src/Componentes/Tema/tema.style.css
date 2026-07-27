@@ -1,0 +1,12 @@
+.titulo-tema {
+    font-family: var(--font-titles);
+    font-weight: 600;
+    font-size: var(--font-size-l);
+    color: var(--color-text-primary);
+    text-transform: uppercase;
+    line-height: 125%;
+    letter-spacing: 10%;
+    vertical-align: middle; 
+    text-transform: uppercase;
+    margin: 32px 0;
+}

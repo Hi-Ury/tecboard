@@ -1,0 +1,6 @@
+.title-form {
+    font-weight: 400;
+    font-size: var(--font-size-l);
+    line-height: var(--line-height-headings);
+    color: var(--color-text-primary);
+}
